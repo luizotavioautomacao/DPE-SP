@@ -85,49 +85,27 @@ Cinco conferências na PUC-Rio (1973).
 
 ## Como já caiu
 
-Enunciado abreviado e resposta do gabarito. Abra a prova para resolver a questão inteira.
+Enunciado abreviado. Abra a prova para resolver a questão inteira.
 
 - [2023, Q88](?doc=provas%2FDPE-SP-2023): Toda a segunda metade da Idade Média vai assistir à transformação dessas velhas práticas e à invenção de novas formas de justiça, de novas formas de práticas e procedimentos judiciários. Formas que são absolutamente capitais para a história da Europa e para a…
-  - **Gabarito:** B) o inquérito.
 - [2023, Q86](?doc=provas%2FDPE-SP-2023): Na obra “Necropolítica”, após examinar o funcionamento do necropoder no contexto da ocupação colonial contemporânea, o pensador Achille Mbembe discorre sobre as características das guerras da época da globalização. Considerando essas características, segundo…
-  - **Gabarito:** C) o inimigo à submissão, independentemente de consequências imediatas, efeitos secundários e “danos colaterais” das ações militares.
 - [2023, Q85](?doc=provas%2FDPE-SP-2023): Segundo Delgado e Stefancic, em seu livro “Teoria Crítica da Raça”, uma crítica que os teóricos da teoria crítica da raça endereçam à neutralidade racial consiste em afirmar que ela nos permitirá corrigir
-  - **Gabarito:** E) apenas os danos raciais extremamente gritantes.
 - [2023, Q84](?doc=provas%2FDPE-SP-2023): Em sua obra “Teoria Geral do Direito e do Estado”, Hans Kelsen, ao discutir o “conceito de direito”, aborda a relação entre validade e eficácia. A respeito dessa relação, sustenta que
-  - **Gabarito:** C) uma norma jurídica somente pode ser considerada válida se pertencer a uma ordem que, no todo, é eficaz.
 - [2023, Q83](?doc=provas%2FDPE-SP-2023): De acordo com Delgado e Stefancic, na obra “Teoria Crítica da Raça”, os pensadores da teoria crítica da raça – e, de certo modo, os ativistas dos direitos civis em geral – podem ser divididos em dois grupos ou escolas. Para uma dessas escolas, o racismo seria…
-  - **Gabarito:** E) realistas ou deterministas econômicos.
 - [2023, Q82](?doc=provas%2FDPE-SP-2023): Minha preocupação é com aquelas formas de soberania cujo projeto central não é a luta pela autonomia, mas “a instrumen- talização generalizada da existência humana e a destruição material de corpos humanos e populações”. Tais formas da soberania estão longe…
-  - **Gabarito:** A) biopoder e o estado de exceção.
 - [2019, Q84](?doc=provas%2FDPE-SP-2019): Referindo-se ao conceito de direito e à ideia de justiça em seu livro Teoria geral do direito e do Estado, Hans Kelsen afirma que “libertar o conceito de Direito da ideia de justiça é difícil porque ambos são constantemente confundidos no pensamento político…
-  - **Gabarito:** A) apenas com o sentido de legalidade é que a justiça pode fazer parte de uma ciência do Direito.
 - [2019, Q83](?doc=provas%2FDPE-SP-2019): A partir da leitura da tragédia Édipo-Rei, segundo Michel Foucault, em A Verdade e as formas jurídicas, o inquérito, considerado como um procedimento de produção da verdade judiciária na Antiguidade, inclui, necessariamente, a
-  - **Gabarito:** A) figura da testemunha.
 - [2019, Q82](?doc=provas%2FDPE-SP-2019): Considere as assertivas abaixo acerca do conceito de órgão do Estado, explicitado por Hans Kelsen em sua obra Teoria Geral do Direito e do Estado. I. Quem quer que cumpra uma função determinada pela ordem jurídica é um órgão. II. A qualidade de órgão de um…
-  - **Gabarito:** B) I, II e IV.
 - [2015, Q88](?doc=provas%2FDPE-SP-2015): “O atestado de que a prisão fracassa em reduzir os crimes deve talvez ser substituído pela hipótese de que a prisão conseguiu muito bem produzir a delinquência, tipo especificado, forma política ou economicamente menos perigosa − talvez até utilizável − de…
-  - **Gabarito:** A) objetivar a delinquência por trás da infração e consolidar a delinquência no movimento das ilegalidades.
 - [2015, Q85](?doc=provas%2FDPE-SP-2015): Segundo a explicação de H. Kelsen, na obra O que é justiça?, a doutrina do Direito natural pressupõe que o valor é
-  - **Gabarito:** E) imanente à realidade e é absoluto.
 - [2015, Q83](?doc=provas%2FDPE-SP-2015): Segundo as análises de Michel Foucault em seu livro Vigiar e punir, a necessidade de uma classificação paralela dos crimes e dos castigos, assim como a necessidade de uma individualização das penas em conformidade com as características singulares de cada…
-  - **Gabarito:** C) à reforma humanista do Direito penal, no século XVIII.
 - [2013, Q87](?doc=provas%2FDPE-SP-2013): Para Michel Foucault, em Vigiar e punir, as razões de ser essenciais da reforma penal no século XVIII, também denominada Reforma Humanista do Direito penal, são constituir uma nova economia e uma nova tecnologia do poder de
-  - **Gabarito:** D) punir.
 - [2013, Q85](?doc=provas%2FDPE-SP-2013): Na obra O que é justiça?, Hans Kelsen explicita que sua Teoria Pura do Direito formula a regra de Direito (usando o termo em sentido descritivo) como um juízo
-  - **Gabarito:** A) hipotético em que o delito surge como condição essencial e a sanção como a consequência.
 - [2013, Q84](?doc=provas%2FDPE-SP-2013): Considere as seguintes afirmações sobre a Teoria Pura do Direito de Hans Kelsen: I. A Teoria Pura do Direito trata o Direito como um sistema de normas válidas criadas por atos de seres humanos. II. A Teoria Pura do Direito, assumindo o sincretismo…
-  - **Gabarito:** A) I e III.
 - [2013, Q83](?doc=provas%2FDPE-SP-2013): “Levado pela onipresença dos dispositivos de disciplina, apoiando-se em todas as aparelhagens carcerárias, este poder se tornou uma das funções mais importantes de nossa sociedade. Nela há juízes da normalidade em toda parte. Estamos na sociedade do…
-  - **Gabarito:** E) normalizador.
 - [2013, Q81](?doc=provas%2FDPE-SP-2013): Na obra O que é justiça?, ao discorrer sobre a justiça como um problema de justificação do comportamento humano, Hans Kelsen afirma: “(...) não é de admirar que as inúmeras teorias de justiça apresentadas desde tempos imemoriais até os dias de hoje se deixem…
-  - **Gabarito:** C) metafísico-religioso e pseudo-racionalista.
 - [2012, Q88](?doc=provas%2FDPE-SP-2012): Na perspectiva da Teoria Pura do Direito de Hans Kelsen, é possível distinguir uma “jurisprudência” que trata da validade do Direito de outra que considera a eficácia do Direito. Para o pensador, estas jurisprudências “andam lado a lado” e “nenhuma é capaz de…
-  - **Gabarito:** D) jurisprudência normativa e jurisprudência sociológica.
 - [2012, Q86](?doc=provas%2FDPE-SP-2012): Um dos instrumentos do poder disciplinar, caracterizado por Michel Foucault em seu livro Vigiar e Punir, consiste em uma forma de punição que é, ao mesmo tempo, um exercício das condutas dos indivíduos. Este instrumento da disciplina é denominado, pelo autor,
-  - **Gabarito:** B) sanção normalizadora.
 - [2012, Q82](?doc=provas%2FDPE-SP-2012): Em Vigiar e Punir, Michel Foucault explicita os mecanismos disciplinares de poder que, segundo o filósofo, caracterizam a forma institucional da prisão do início do século XIX. De acordo com as análises deste autor, pode-se afirmar que a modalidade panóptica…
-  - **Gabarito:** E) não está na dependência imediata nem é o prolongamento direto das estruturas jurídico-políticas de uma sociedade e, entretanto, não é absolutamente independente destas estruturas.
 - [2010, Q86](?doc=provas%2FDPE-SP-2010): “Esse princípio tem, nas regras de Direito, uma função análoga a que tem o princípio da causalidade nas leis naturais por meio das quais a ciência natural descreve a natureza. Uma regra de direito, por exemplo, é a afirmação de que, se um homem cometeu um…
-  - **Gabarito:** E) da imputação.
 - [2010, Q83](?doc=provas%2FDPE-SP-2010): Em sua Teoria Pura do Direito, Hans Kelsen concebe o Direito como uma “técnica social específica”. Segundo o filósofo, na obra O que é justiça?, “esta técnica é caracterizada pelo fato de que a ordem social designada como ‘Direito’ tenta ocasionar certa…
-  - **Gabarito:** D) uma ordem coercitiva.

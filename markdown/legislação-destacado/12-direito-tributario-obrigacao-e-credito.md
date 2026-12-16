@@ -13,32 +13,47 @@
 - **Extinção** (art. 156) e **exclusão** (art. 175: isenção e anistia).
 - **Decadência** (arts. 150, § 4º, e 173) e **prescrição** (art. 174): 5 anos. O pedido de parcelamento, mesmo indeferido, **interrompe a prescrição** (Súmula 653 do STJ).
 
+## Aprofundamento: o que já caiu
+
+### Sistema tributário na Constituição ([texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html))
+
+- **Art. 145:** impostos, taxas (poder de polícia ou serviço público específico e divisível) e contribuição de melhoria; impostos graduados pela **capacidade econômica** sempre que possível.
+- **Art. 146:** **lei complementar** resolve conflitos de competência, regula limitações e fixa normas gerais (obrigação, lançamento, crédito, **prescrição e decadência**).
+- **Art. 150:** legalidade; isonomia; irretroatividade; **anterioridade** anual e nonagesimal; vedação ao confisco e à limitação de tráfego por tributo; **imunidades** (recíproca; entidades religiosas e templos; partidos, sindicatos, educação e assistência sem fins lucrativos; livros e jornais; fonogramas brasileiros).
+- **Arts. 151 e 152:** uniformidade geográfica para a União; Estados e Municípios não podem diferenciar bens pela procedência ou destino.
+- **Reforma (EC 132/2023):** criou o **IBS**, de competência compartilhada entre Estados, DF e Municípios (art. 156-A). Provas antigas não a consideram.
+
+### Tribunais Superiores a favor do contribuinte
+
+| Enunciado | O que diz |
+| --- | --- |
+| Súmula 70 do STF | Não se interdita estabelecimento para cobrar tributo |
+| Súmula 323 do STF | Não se apreendem mercadorias para cobrar tributo |
+| Súmula 547 do STF | Não se impede o devedor de exercer sua atividade profissional |
+| Súmula Vinculante 21 | Inconstitucional exigir depósito ou arrolamento para **recurso administrativo** |
+| Súmula Vinculante 28 | Inconstitucional exigir depósito prévio para **ação judicial** sobre o crédito |
+| Súmula 373 do STJ | Ilegítimo o depósito prévio para recurso administrativo |
+| Súmula 430 do STJ | O simples inadimplemento **não** torna o sócio-gerente responsável |
+
+Do outro lado, e também cobradas: **Súmula 435 do STJ** (presume-se dissolvida irregularmente a empresa que deixa o domicílio fiscal sem comunicar, o que permite redirecionar a execução) e **Súmula 436** (a declaração do contribuinte já constitui o crédito).
+
+Fontes: [súmulas do STJ](https://scon.stj.jus.br/docs_internet/VerbetesSTJ.pdf) (conferidas) e [súmulas do STF](https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Completo.pdf) (⚠️ o site recusou a conferência automática; o resumo vem de busca).
+
 ## Como já caiu
 
-Enunciado abreviado e resposta do gabarito. Abra a prova para resolver a questão inteira.
+Enunciado abreviado. Abra a prova para resolver a questão inteira.
 
 - [2023, Q16](?doc=provas%2FDPE-SP-2023): Sobre tributos e crédito tributário,
-  - **Gabarito:** C) a homologação judicial de partilhas ou adjudicações em arrolamentos sumários independe da prova de prévio recolhimento do imposto de transmissão causa mortis (ITCMD).
 - [2023, Q15](?doc=provas%2FDPE-SP-2023): Sobre o parcelamento do crédito tributário:
-  - **Gabarito:** C) O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional, pois caracteriza confissão extrajudicial do débito.
 - [2019, Q11](?doc=provas%2FDPE-SP-2019): Sobre a suspensão do crédito tributário, é correto afirmar:
-  - **Gabarito:** E) O parcelamento não dispensa o contribuinte do cumprimento das obrigações acessórias.
 - [2019, Q9](?doc=provas%2FDPE-SP-2019): Com relação ao sistema tributário nacional, é correto afirmar:
-  - **Gabarito:** E) Segundo o Código Tributário Nacional, entram em vigor, no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação, os dispositivos de lei referentes a impostos sobre o patrimônio ou a renda, que extinguem ou reduzem isenções.
 - [2015, Q15](?doc=provas%2FDPE-SP-2015): Os Tribunais Superiores se posicionaram em matéria de defesa dos interesses dos contribuintes em face do poder público, no sentido de que
-  - **Gabarito:** B) o mandado de segurança é ação adequada para o contribuinte postular a declaração de compensação tributária, mas a compensação dos créditos não poderá ser deferida em medida liminar.
 - [2015, Q14](?doc=provas%2FDPE-SP-2015): No âmbito da Administração Tributária e da defesa dos direitos dos contribuintes em juízo, é correto afirmar:
-  - **Gabarito:** B) De acordo com decisão do Supremo Tribunal Federal, é legítima a postura do Estado em apreender mercadorias quando essas não estiverem acompanhadas de documentação fiscal idônea a provar sua origem e em retê-las até a comprovação de procedência.
 - [2013, Q9](?doc=provas%2FDPE-SP-2013): A isenção tributária
-  - **Gabarito:** A) no Estado de São Paulo ocorre na transmissão de bens imóveis, por doação, em imóveis de valor inferior a 2.500 UFESP.
 - [2012, Q15](?doc=provas%2FDPE-SP-2012): Em relação às espécies de responsabilidade tributária, na responsabilidade
-  - **Gabarito:** E) de terceiros devedores, o dever em relação ao patrimônio de outrem exsurge, em geral, do vínculo jurídico existente para com incapazes ou entes despersonalizados.
 - [2009, Q19](?doc=provas%2FDPE-SP-2009): É correto afirmar que
-  - **Gabarito:** A) o magistrado pode decretar a prescrição de ofício, desde que ouça previamente a Fazenda Pública.
 - [2009, Q18](?doc=provas%2FDPE-SP-2009): Quanto ao lançamento tributário, é correto afirmar que
-  - **Gabarito:** C) a retificação da declaração por iniciativa do próprio declarante, quando vise a redução ou exclusão de tributo, somente pode ser admitida mediante comprovação do erro em que se funde, e antes de notificado o lançamento.
 - [2009, Q16](?doc=provas%2FDPE-SP-2009): Assinale a alternativa INCORRETA.
-  - **Gabarito:** D) Para aplicação da legislação tributária a autoridade competente poderá se valer da equidade, na ausência de disposição legal expressa, inclusive para dispensa do pagamento do tributo devido.
 
 ## Código Tributário Nacional, arts. 96 a 193
 

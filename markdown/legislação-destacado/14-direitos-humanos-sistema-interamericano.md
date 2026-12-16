@@ -14,44 +14,57 @@
 
 > O texto do Protocolo de San Salvador (Decreto 3.321/1999) não está reproduzido aqui; leia-o no Planalto.
 
+## Aprofundamento: o que já caiu
+
+### Desacato e liberdade de expressão (CADH, art. 13)
+
+- **STF (ADPF 496, 2020):** por maioria, julgou a ação improcedente e fixou a tese: "Foi recepcionada pela Constituição de 1988 a norma do art. 331 do Código Penal, que tipifica o crime de desacato". A ementa limita o crime a **casos graves e evidentes** de menosprezo à função pública e afirma que a liberdade de expressão não é absoluta. Ficaram vencidos os ministros Edson Fachin e Rosa Weber. [Acórdão no Senado](https://legis.senado.leg.br/norma/36551043/publicacao/36551125)
+- **STJ (HC 379.269, Terceira Seção, 2017):** desacato continua sendo crime; a Quinta Turma havia decidido o contrário em 2016 (REsp 1.640.084). [Notícia do STJ](https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-05-29_08-39_Terceira-Secao-define-que-desacato-continua-a-ser-crime.aspx)
+- **Comissão Interamericana:** a Declaração de Princípios sobre Liberdade de Expressão (princípio 11) considera as leis de desacato incompatíveis com o art. 13. ⚠️ O texto original da CIDH não foi aberto nesta pesquisa.
+- **Atenção na prova de Defensoria:** separe a posição da CIDH (incompatível) da posição do STF e do STJ (compatível). A questão de 2015 é anterior a essas decisões.
+
+### Controle de convencionalidade e posição dos tratados
+
+- **Origem na Corte IDH:** caso *Almonacid Arellano vs. Chile* (2006): o juiz nacional deve confrontar a lei interna com a Convenção **e com a interpretação que a Corte lhe dá**. [Estudo publicado pelo CNJ](https://www.cnj.jus.br/wp-content/uploads/conteudo/arquivo/2016/09/2ec6678e8e725f2509d87aa661bc6926.pdf)
+- **CNJ:** a [Recomendação 123/2022](https://atos.cnj.jus.br/atos/detalhar/4305), alterada pela Recomendação 168/2026, recomenda ao Judiciário observar os tratados de direitos humanos, **exercer o controle de convencionalidade** conforme a jurisprudência da Corte IDH e priorizar os processos ligados a condenações do Brasil.
+- **Hierarquia no Brasil:** tratado de direitos humanos aprovado pelo rito do art. 5º, § 3º, vale como **emenda constitucional**; os demais têm status **supralegal** (RE 466.343). Daí a [Súmula Vinculante 25](https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1268): é ilícita a prisão civil do depositário infiel. ⚠️ O portal do STF recusou a conferência automática.
+
+### Resolução AG/RES. 2801 da OEA (2013), sobre Defensorias
+
+[Texto em espanhol (cópia publicada pela Anadep)](https://www.anadep.org.br/wtksite/cms/conteudo/17637/OEA_-_Resoluci_n_2801_-_Autonomia_de_las_Defensor_as_P_blicas_como_garantia_de_acceso_a_la_Justicia.pdf). É a terceira da série, depois da 2656 (2011) e da 2714 (2012).
+
+- O acesso à justiça é direito fundamental e também o **meio** de restabelecer os demais direitos.
+- Reitera que os defensores públicos oficiais gozem de **independência e autonomia funcional, financeira e/ou orçamentária e técnica**, livres de ingerências de outros Poderes.
+- Incentiva os Estados sem Defensoria a criá-la.
+- Incentiva a participação dos defensores no Sistema Interamericano, **desde o primeiro ato contra a pessoa** até a sentença da Corte.
+
+### Opiniões consultivas (CADH, art. 64)
+
+- Podem ser pedidas por **Estados-membros da OEA** (mesmo os que não são parte da Convenção) e por órgãos da OEA; o Estado também pode consultar sobre a compatibilidade de **lei interna** (art. 64.2). O texto está mais abaixo, neste arquivo.
+- **OC-5/85:** a exigência de registro profissional obrigatório para jornalistas é incompatível com o art. 13. O STF a citou ao dispensar o diploma de jornalista (RE 511.961). ⚠️ Não conferido em fonte oficial nesta pesquisa.
+- **OC-18/03:** igualdade e não discriminação é norma de *jus cogens*; migrantes em situação irregular têm direitos trabalhistas. ⚠️ Não conferido em fonte oficial nesta pesquisa.
+
 ## Como já caiu
 
-Enunciado abreviado e resposta do gabarito. Abra a prova para resolver a questão inteira.
+Enunciado abreviado. Abra a prova para resolver a questão inteira.
 
 - [2019, Q72](?doc=provas%2FDPE-SP-2019): Com relação às garantias penais e processuais penais no âmbito do Sistema Interamericano de Direitos Humanos, é correto afirmar:
-  - **Gabarito:** D) O direito à proteção judicial previsto na Convenção Americana de Direitos Humanos engloba a proteção contra violação de direitos previstos na Constituição e na lei, além da própria Convenção.
 - [2015, Q72](?doc=provas%2FDPE-SP-2015): Sobre a compatibilidade do crime de desacato, tipificado no artigo 331 do Código Penal brasileiro, com os tratados internacionais de direitos humanos, é correto afirmar:
-  - **Gabarito:** A) A Comissão Interamericana já entendeu que as leis que punem a manifestação ofensiva dirigida a funcionários públicos, geralmente conhecidas como “leis de desacato”, atentam contra a liberdade de expressão e o direito à informação.
 - [2015, Q70](?doc=provas%2FDPE-SP-2015): Sobre a proteção dos direitos humanos no Brasil pelo sistema interamericano, considere as assertivas abaixo. I. Durante a ditadura civil-militar, a maior parte das denúncias à Comissão Interamericana foi realizada por indivíduos ou grupo de indivíduos e…
-  - **Gabarito:** D) I e IV.
 - [2013, Q72](?doc=provas%2FDPE-SP-2013): Na sentença do Caso Mendoza y otros con Argentina, de 14 de maio de 2013, a Corte Interamericana de Direitos Huma-nos declarou a República da Argentina internacionalmente responsável, bem como obrigou a referida nação ao cumprimento das devidas reparações…
-  - **Gabarito:** C) direitos da criança, direito à proteção judicial, direito à vida e direito à integridade pessoal contra a tortura e a pena perpétua privativa de liberdade.
 - [2013, Q71](?doc=provas%2FDPE-SP-2013): Durante a 43a Assembleia Geral da OEA, na sessão plenária de 05 de junho de 2013, foi aprovada por unanimidade a Resolução no 2801/13. Trata-se do terceiro documento aprovado pela OEA referente à Defensoria Pública no âmbito do acesso à justiça. Dentre as…
-  - **Gabarito:** A) Incentivar os Estados que já dispõem da instituição da Defensoria Pública para que considerem a possibilidade de criação de um Conselho Nacional da Defensoria Pública para zelar pela autonomia funcional, financeira e administrativa, assim como fiscalizar e otimizar o acesso justiça à população carente.
 - [2013, Q70](?doc=provas%2FDPE-SP-2013): Quanto ao Sistema Interamericano de Proteção dos Direitos Humanos, é correto afirmar:
-  - **Gabarito:** D) A Comissão Interamericana de Direitos Humanos utiliza-se frequentemente das visitas e inspeções in loco, porém o Brasil, ao depositar a carta de adesão à Convenção Americana, fez uma declaração interpretativa no sentido de não reconhecer um direito automático dessas visitas e inspeções, dependendo de anuência expressa do Estado.
 - [2013, Q69](?doc=provas%2FDPE-SP-2013): Em relação à Corte Interamericana de Direitos Humanos e sua jurisprudência, é correto afirmar:
-  - **Gabarito:** C) No caso Atala Riffo y ninãs, a Corte Interamericana de Direitos Humanos decidiu pela responsabilidade internacional do Estado violador em face do tratamento discriminatório e da interferência indevida na vida privada da vítima em razão de sua orientação sexual.
 - [2013, Q66](?doc=provas%2FDPE-SP-2013): Em relação às opiniões consultivas da Corte Interamericana de Direitos Humanos, considere as seguintes afirmações: I. Em decisão recente, o Supremo Tribunal Federal considerou inconstitucional a exigência de diploma de jornalismo para o exercício da profissão…
-  - **Gabarito:** E) I, III e IV, somente.
 - [2012, Q68](?doc=provas%2FDPE-SP-2012): Em relação ao caso da senhora Maria da Penha Maia Fernandes, que transcorreu perante o Sistema Interamericano de Direitos Humanos, a
-  - **Gabarito:** C) Comissão Interamericana de Direitos Humanos reconheceu que o Estado brasileiro descumpriu o dever de garantir às pessoas sujeitas à sua jurisdição o exercício livre e pleno de seus direitos humanos e recomendou que o Brasil simplificasse os procedimentos judiciais penais.
 - [2012, Q67](?doc=provas%2FDPE-SP-2012): Os Defensores Públicos Interamericanos
-  - **Gabarito:** B) atuam por designação da Corte Interamericana de Direitos Humanos para que assumam a representação legal de vítimas que não tenham designado defensor próprio.
 - [2012, Q66](?doc=provas%2FDPE-SP-2012): A Opinião Consultiva no 18, de 17 de setembro de 2003, foi expedida
-  - **Gabarito:** E) pela Corte Interamericana de Direitos Humanos entendendo que se vulnera o direito ao devido processo legal pela negativa de prestação de um serviço público gratuito de defesa legal a favor da pessoa necessitada.
 - [2010, Q65](?doc=provas%2FDPE-SP-2010): A Lei Complementar no 132, de 7 de outubro de 2009, ao introduzir alterações na Lei Complementar Federal no 80, de 12 de janeiro de 1994, estabeleceu como função institucional da Defensoria Pública, “representar aos sistemas internacionais de proteção dos…
-  - **Gabarito:** A) I, III, e IV, somente.
 - [2009, Q87](?doc=provas%2FDPE-SP-2009): No Sistema Interamericano de Direitos Humanos, pessoas e organizações não-governamentais podem peticionar diretamente
-  - **Gabarito:** A) à Comissão Interamericana de Direitos Humanos e à Corte Interamericana de Direitos Humanos, a esta última somente para solicitar medidas provisórias em casos que já estejam sob sua análise.
 - [2009, Q84](?doc=provas%2FDPE-SP-2009): No Protocolo de San Salvador está reconhecido o direito de petição ao Sistema Interamericano de Direitos Huma-nos nos casos de violação
-  - **Gabarito:** E) dos direitos à livre associação sindical e à educação.
 - [2009, Q81](?doc=provas%2FDPE-SP-2009): As decisões proferidas pela Corte Interamericana de Direitos Humanos, quando não implementadas pelo Estado brasileiro,
-  - **Gabarito:** A) podem ser executadas como título executivo judicial perante a vara federal competente territorialmente.
 - [2006, Q87](?doc=provas%2FDPE-SP-2006): Maria da Penha Maia Fernandez durante anos de convi- vência matrimonial foi alvo de violência doméstica perpe- trada por seu marido, o que culminou em tentativa de homicídio que a tornou paraplégica. Passados quinze anos da agressão, ainda não havia decisão…
-  - **Gabarito:** C) denunciar o caso à Comissão Interamericana de Direitos Humanos, para que se iniciasse um processo contra o Brasil, não mais se aguardando o esgotamento dos recursos da jurisdição interna brasileira.
 - [2006, Q84](?doc=provas%2FDPE-SP-2006): No que diz respeito à interpretação da Convenção Americana de Direitos Humanos (OEA, 1969), a partir de suas regras, é possível afirmar que
-  - **Gabarito:** E) as leis dos Estados-partes podem ampliar o gozo ou o exercício de qualquer direito ou liberdade previstos na Convenção, para além do que ela prevê.
 
 ## Convenção Americana sobre Direitos Humanos
 

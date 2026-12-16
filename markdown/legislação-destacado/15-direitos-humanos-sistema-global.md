@@ -15,42 +15,42 @@
 - **Status de emenda constitucional** (art. 5º, § 3º): Convenção das Pessoas com Deficiência, Tratado de Marraqueche e Convenção Interamericana contra o Racismo.
 - **Tribunal Penal Internacional** (Estatuto de Roma, em vigor em 2002): julga **pessoas**, por genocídio, crimes contra a humanidade, de guerra e de agressão, de forma complementar.
 
+## Aprofundamento: quem pode reclamar a um comitê da ONU contra o Brasil
+
+A regra é: o comitê só recebe **comunicação individual** se o Estado aceitar, por declaração ou por protocolo. Em geral exige **esgotamento dos recursos internos**.
+
+| Comitê | Como o Brasil aceitou | Fonte |
+| --- | --- | --- |
+| Direitos Humanos (PIDCP) | 1º Protocolo Facultativo, **Decreto 11.777/2023** (promulga também o 2º, sobre pena de morte, com reserva para tempo de guerra) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2023/decreto-11777-9-novembro-2023-794923-publicacaooriginal-169985-pe.html) |
+| Discriminação racial (CERD) | Declaração do **art. 14**, depositada em 17/6/2002 | [FUNAG](https://funag.gov.br/biblioteca-nova/pdf/mostraPdf/1/370/combate_ao_racismo) |
+| Mulher (CEDAW) | Protocolo Facultativo, Decreto 4.316/2002 | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2002/decreto-4316-30-julho-2002-470923-publicacaooriginal-1-pe.html) |
+| Tortura (CAT) | Declaração do **art. 22**, aprovada pelo Decreto Legislativo 57/2006 | [Câmara](https://www2.camara.leg.br/legin/fed/decleg/2006/decretolegislativo-57-17-abril-2006-541785-convencao-47917-pl.html) |
+| Pessoas com deficiência | Protocolo Facultativo, Decreto 6.949/2009 (com status de emenda constitucional) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2009/decreto-6949-25-agosto-2009-590871-publicacaooriginal-115983-pe.html) |
+| Criança | 3º Protocolo (comunicações), Decreto 12.313/2024 | [Planalto](https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2024/12/decreto-promulga-protocolo-sobre-direitos-da-crianca-que-delimita-canais-para-denuncia-de-violacoes) |
+| Direitos econômicos, sociais e culturais (PIDESC) | **Não aceitou:** o protocolo não foi assinado nem ratificado | [Nota Técnica PFDC/MPF 27/2026](https://www.mpf.mp.br/atuacao/defesa-dos-direitos-do-cidadao/legislacao/notas-tecnicas/2026/nota-tecnica-27-2026-assjidh-pfdc-mpf-pgr-00403458_2026.pdf/@@download/file) |
+
+- **Provas antigas:** o protocolo do PIDCP só foi promulgado em 2023 e o da Criança em 2024; o gabarito de uma prova anterior pode refletir a situação da época.
+
 ## Como já caiu
 
-Enunciado abreviado e resposta do gabarito. Abra a prova para resolver a questão inteira.
+Enunciado abreviado. Abra a prova para resolver a questão inteira.
 
 - [2019, Q71](?doc=provas%2FDPE-SP-2019): No tocante ao acesso, processo e decisões de órgãos internacionais de monitoramento de direitos humanos, é correto afirmar:
-  - **Gabarito:** C) Tanto a Comissão Interamericana de Direitos Humanos, quanto as vítimas ou seus representantes podem requerer a concessão de medidas provisórias, nos casos contenciosos que já se encontrem em conhecimento da Corte Interamericana de Direitos Humanos.
 - [2013, Q65](?doc=provas%2FDPE-SP-2013): A respeito dos Comitês de monitoramento, órgãos criados por tratados internacionais de direitos humanos do sistema da ONU, é correto afirmar:
-  - **Gabarito:** E) O Brasil aderiu ao Protocolo Facultativo à Convenção sobre os Direitos das Pessoas com Deficiência, que confere ao seu Comitê a autoridade de considerar inadmissível a comunicação quando os fatos que a motivaram tenham ocorrido antes da entrada em vigor do presente Protocolo para o Estado Parte em apreço, salvo se tais fatos continuaram ocorrendo após aquela data.
 - [2012, Q72](?doc=provas%2FDPE-SP-2012): A respeito dos requisitos de admissibilidade para a apresentação de comunicações individuais perante o Comitê contra a Tortura das Nações Unidas, a teor do que dispõe a Convenção contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes,…
-  - **Gabarito:** C) III e IV.
 - [2012, Q70](?doc=provas%2FDPE-SP-2012): Dos tratados internacionais abaixo, qual o Brasil ainda NÃO ratificou?
-  - **Gabarito:** A) Convenção sobre a Proteção dos Direitos de todos os Trabalhadores Migrantes e de suas Famílias.
 - [2012, Q69](?doc=provas%2FDPE-SP-2012): A respeito do Mecanismo Preventivo Nacional, estabelecido pelo Protocolo Facultativo da Convenção contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes é correto afirmar que
-  - **Gabarito:** E) todos os recursos necessários para seu funcionamento devem ser colocados à disposição pelo Estado-parte.
 - [2012, Q65](?doc=provas%2FDPE-SP-2012): Dos direitos abaixo, qual é passível de suspensão, na forma do artigo 4o do Pacto Internacional sobre Direitos Civis e Políticos?
-  - **Gabarito:** C) Não ser obrigado a executar trabalhos forçados ou obrigatórios.
 - [2010, Q72](?doc=provas%2FDPE-SP-2010): Qual dos tratados internacionais de direitos humanos abaixo prevê o dever para os Estados de promover a proteção, preservação e melhoramento do meio ambiente?
-  - **Gabarito:** B) Protocolo Adicional à Convenção Americana sobre Direitos Humanos em matéria de Direitos Econômicos, Sociais e Culturais.
 - [2010, Q70](?doc=provas%2FDPE-SP-2010): Considere as seguintes afirmações: I. O Alto Comissariado das Nações Unidas para Direitos Humanos, criado a partir de recomendação da Conferência Mundial sobre Direitos Humanos, tem por função coordenar as atividades desenvolvidas pelos demais órgãos da ONU a…
-  - **Gabarito:** D) I e III.
 - [2009, Q89](?doc=provas%2FDPE-SP-2009): O Tribunal Penal Internacional tem competência para julgar pessoas
-  - **Gabarito:** A) acusadas de crimes de guerra, contra a humanidade e genocídio, ocorridos a partir da entrada em vigor do Estatuto de Roma, em 2002.
 - [2009, Q88](?doc=provas%2FDPE-SP-2009): O denominado “Sistema ONU” de proteção dos direitos humanos inclui
-  - **Gabarito:** B) o Conselho de Direitos Humanos, os altos comissários, os relatores especiais, os comitês criados pelos tratados internacionais e o Tribunal Penal Internacional.
 - [2009, Q85](?doc=provas%2FDPE-SP-2009): No sistema global, a Convenção sobre Eliminação de Todas as Formas de Discriminação contra a Mulher, ratificada pelo Brasil em 1984, é um marco no tocante ao combate da discriminação contra a mulher e na afirmação de sua cidadania. Sobre essa Convenção é…
-  - **Gabarito:** C) a adoção pelo Brasil do Protocolo Facultativo à Convenção, em 2002, aperfeiçoou a sistemática de monitoramento da Convenção, com a possibilidade de apresentação de denúncias por mulheres, individualmente ou em grupos, em casos de violação.
 - [2009, Q83](?doc=provas%2FDPE-SP-2009): No tocante aos mecanismos de monitoramento e implementação dos direitos que contemplam, o Pacto Internacional dos Direitos Civis e Políticos e o Pacto Internacional dos Direitos Econômicos, Sociais e Culturais têm em comum
-  - **Gabarito:** B) o envio de relatórios.
 - [2006, Q89](?doc=provas%2FDPE-SP-2006): Em atenção ao que dispõe o Pacto Internacional dos Direitos Civis e Políticos e seu Segundo Protocolo Adicional com vista à Abolição da Pena de Morte, a pena de morte é
-  - **Gabarito:** B) proibida em qualquer hipótese, exceto mediante reserva formulada pelo Estado-parte, no ato de ratificação do tratado, relacionada à sua aplicação apenas em tempo de guerra.
 - [2006, Q88](?doc=provas%2FDPE-SP-2006): Considere as afirmações seguintes, baseadas na Declaração e Programa de Ação da Conferência Mundial dos Direitos Humanos (Viena, 1993). I. Todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados. II. A comunidade…
-  - **Gabarito:** D) I, II e III.
 - [2006, Q86](?doc=provas%2FDPE-SP-2006): Comparando-se a natureza da obrigação estatal de tornar efetivos os direitos humanos e liberdades fundamentais, nos termos do Pacto Internacional dos Direitos Econômicos, Sociais e Culturais e do Pacto Internacional dos Direitos Civis e Políticos, é correto…
-  - **Gabarito:** E) O conceito de realização progressiva dos direitos econômicos, sociais e culturais não deve ser interpretado como supressor do caráter obrigatório de promoção daqueles direitos.
 - [2006, Q85](?doc=provas%2FDPE-SP-2006): Segundo a Convenção contra a Tortura e outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes (ONU, 1984), para a caracterização da tortura é relevante
-  - **Gabarito:** C) a finalidade do ato e irrelevante o local onde ocorre.
 
 ## Pacto Internacional sobre Direitos Civis e Políticos
 

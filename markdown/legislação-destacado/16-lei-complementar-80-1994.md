@@ -12,60 +12,34 @@ O tema "LC 80/94 e LC 988/06" é o maior da matéria: 26 questões em 7 das 8 pr
 
 ## Como já caiu
 
-Enunciado abreviado e resposta do gabarito. Abra a prova para resolver a questão inteira.
+Enunciado abreviado. Abra a prova para resolver a questão inteira.
 
 - [2019, Q75](?doc=provas%2FDPE-SP-2019): Na organização da Defensoria Pública do Estado de São Paulo,
-  - **Gabarito:** D) o Ouvidor-Geral, nomeado para mandato de 2 (dois) anos, será membro do Conselho Superior, sem direito a voto.
 - [2015, Q77](?doc=provas%2FDPE-SP-2015): A Defensoria Pública do Estado de São Paulo dispõe de mecanismos de participação popular, com o intuito de tornar a instituição plural e democrática, assim como para nortear a atuação condizente com as necessidades sociais dos seus próprios destinatários.…
-  - **Gabarito:** D) I, III e V.
 - [2015, Q74](?doc=provas%2FDPE-SP-2015): A legislação vigente confere à Defensoria Pública, como expressão e instrumento do regime democrático, a atribuição de prestar orientação jurídica, difundir e conscientizar os necessitados dos direitos humanos, da cidadania e do ordenamento jurídico. Em…
-  - **Gabarito:** D) I, III e IV.
 - [2015, Q73](?doc=provas%2FDPE-SP-2015): O Conselho Superior da Defensoria Pública do Estado, no exercício de seu poder normativo, editou a Deliberação CSDP no 63/2008, que versa sobre autonomia funcional, independência funcional, parâmetros mínimos de qualidade, teses institucionais, recomendações…
-  - **Gabarito:** D) Parâmetros mínimos de qualidade são modelos e orientações sobre a prestação do serviço de assistência jurídica, visando à sua melhoria contínua, mediante a orientação de todos os órgãos da Defensoria Pública do Estado, fixados pelo Conselho Superior, auxiliado pela Escola da Defensoria Pública do Estado, dotados de efeito vinculativo, não ferindo, contudo, a independência funcional dos Defensores Públicos, que podem, justificadamente, deixar de adotá-los no caso concreto.
 - [2013, Q76](?doc=provas%2FDPE-SP-2013): A respeito dos mecanismos de participação popular na Defensoria Pública paulista, considere as seguintes assertivas: I. Nas sessões do Conselho Superior deve ser franqueada a palavra a qualquer pessoa ou membro ou servidor da Defensoria Pública, nos termos do…
-  - **Gabarito:** D) II e III.
 - [2012, Q80](?doc=provas%2FDPE-SP-2012): Considere as afirmações abaixo, com base na Lei Orgânica Nacional da Defensoria Pública: I. A composição do Conselho Superior da Defensoria Pública do Estado deve incluir, obrigatoriamente, o Defensor Público-Geral, o Subdefensor Público- Geral, o Corregedor…
-  - **Gabarito:** E) I, II, III e IV.
 - [2012, Q79](?doc=provas%2FDPE-SP-2012): A Lei Complementar no 988/06 estabelece o rol de direitos das pessoas que buscam atendimento na Defensoria Pública. O direito à qualidade na execução das funções exige dos membros da Defensoria Pública determinadas atividades, EXCETO
-  - **Gabarito:** A) o atendimento, pelo mesmo Defensor Público, de todos os processos relativos a determinada pessoa, que tramitam na mesma Comarca.
 - [2012, Q75](?doc=provas%2FDPE-SP-2012): Constituem instrumentos e mecanismos de participação popular na gestão e controle da Defensoria Pública do Estado de São Paulo, previstos na Lei Complementar no 988/06:
-  - **Gabarito:** B) Conferência Estadual e Pré-Conferências Regionais; Plano Anual de Atuação; Ouvidoria-Geral; e a possibilidade de uso da palavra por qualquer pessoa nas sessões do Conselho Superior, nos termos regimentais.
 - [2010, Q80](?doc=provas%2FDPE-SP-2010): Entre os objetivos e fundamentos de atuação da Defensoria Pública, previstos na legislação federal e estadual, encontra-se
-  - **Gabarito:** A) a primazia da dignidade da pessoa humana.
 - [2010, Q78](?doc=provas%2FDPE-SP-2010): Entre as inovações advindas da reforma da Lei Orgânica Nacional da Defensoria Pública, promovida pela Lei Complementar Federal no 132, de 07 de outubro de 2009, destaca-se:
-  - **Gabarito:** C) Assegurou ao assistido da Defensoria Pública o direito de ter sua pretensão revista no caso de recusa de atuação pelo Defensor Público.
 - [2010, Q76](?doc=provas%2FDPE-SP-2010): Consoante prevê a Lei Complementar Estadual no 988, de 09 de janeiro de 2006, a observância do plano anual de atuação, aprovado pelo Conselho Superior da Defensoria Pública do Estado após a realização de conferências regionais e estadual com ampla…
-  - **Gabarito:** E) dever dos membros da Defensoria Pública.
 - [2010, Q75](?doc=provas%2FDPE-SP-2010): Quanto à organização da Defensoria Pública do Estado de São Paulo, é correto afirmar:
-  - **Gabarito:** B) Os Núcleos Especializados, ao lado dos Defensores Públicos, são órgãos de execução e possuem representante eleito no Conselho Superior.
 - [2010, Q74](?doc=provas%2FDPE-SP-2010): A Ouvidoria Geral da Defensoria Pública do Estado de São Paulo, após receber queixas de usuários reclamando da dificuldade de identificação do responsável pelo atendimento, resolve formular sugestão de procedimento interno de caráter vinculativo. Apreciar e…
-  - **Gabarito:** C) do Conselho Superior da Defensoria Pública, a quem compete, ouvida a Escola da Defensoria Pública, a fixação de rotinas para atuação dos Defensores Públicos.
 - [2009, Q100](?doc=provas%2FDPE-SP-2009): O Plano Anual de Atuação da Defensoria Pública
-  - **Gabarito:** B) é precedido da realização de Conferência Estadual e de Conferências Regionais, a cada dois anos.
 - [2009, Q98](?doc=provas%2FDPE-SP-2009): A gestão do Fundo de Assistência Judiciária compete
-  - **Gabarito:** A) ao Defensor Público-Geral do Estado.
 - [2009, Q97](?doc=provas%2FDPE-SP-2009): Em relação aos Estagiários de Direito da Defensoria Pública do Estado de São Paulo, pode-se afirmar:
-  - **Gabarito:** A) são órgãos auxiliares da instituição.
 - [2009, Q94](?doc=provas%2FDPE-SP-2009): Compete à Escola da Defensoria Pública do Estado:
-  - **Gabarito:** C) auxiliar o Conselho Superior na fixação de parâmetros mínimos de qualidade para atuação dos Defensores Públicos.
 - [2009, Q93](?doc=provas%2FDPE-SP-2009): Os Núcleos Especializados da Defensoria Pública do Estado caracterizam-se
-  - **Gabarito:** B) por exercerem, simultaneamente, funções de execução e de assessoria a outros órgãos de atuação.
 - [2009, Q92](?doc=provas%2FDPE-SP-2009): Sobre a unidade e a indivisibilidade, princípios institucionais da Defensoria Pública do Estado, é correto afirmar:
-  - **Gabarito:** E) permitem aos Defensores Públicos substituírem-se uns aos outros, sem prejuízo para a atuação institucional ou para a regularidade processual.
 - [2006, Q100](?doc=provas%2FDPE-SP-2006): NÃO é atribuição institucional da Defensoria Pública Paulista:
-  - **Gabarito:** A) atuar subsidiariamente nos Juizados Especiais Federais e na Justiça do Trabalho.
 - [2006, Q99](?doc=provas%2FDPE-SP-2006): Constitui um dos fundamentos de atuação da Defensoria Pública do Estado de São Paulo:
-  - **Gabarito:** B) a prevenção dos conflitos.
 - [2006, Q98](?doc=provas%2FDPE-SP-2006): Considere as seguintes afirmações sobre o plano anual de atuação da Defensoria Pública: I. Norteia a elaboração da proposta orçamentária. II. É encaminhado pelo Conselho Superior. III. É apresentado pelo defensor-geral à Assembléia Legislativa. IV. É…
-  - **Gabarito:** B) I, II e IV, apenas.
 - [2006, Q97](?doc=provas%2FDPE-SP-2006): O poder normativo no âmbito da Defensoria Pública é exercido
-  - **Gabarito:** E) pelo Conselho Superior.
 - [2006, Q96](?doc=provas%2FDPE-SP-2006): NÃO integra o rol de direitos das pessoas destinatárias das funções institucionais da Defensoria Pública previsto na Lei Complementar no 988/06
-  - **Gabarito:** D) o ressarcimento das despesas com transporte.
 - [2006, Q95](?doc=provas%2FDPE-SP-2006): O ouvidor-geral da Defensoria Pública é
-  - **Gabarito:** C) uma pessoa nomeada pelo governador do Estado, a partir de lista tríplice elaborada pelo Conselho Estadual de Defesa dos Direitos da Pessoa Humana – CONDEPE.
 - [2006, Q92](?doc=provas%2FDPE-SP-2006): São órgãos de execução da Defensoria Pública:
-  - **Gabarito:** A) os defensores públicos e os núcleos especializados.
 
 ## Texto da lei
 
