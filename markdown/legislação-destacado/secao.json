@@ -1,0 +1,96 @@
+{
+ "titulo": "🎯 Legislação (Pareto e alta probabilidade)",
+ "tipo": "doc",
+ "arquivos": {
+  "01-direito-constitucional.md": {
+   "titulo": "Direito Constitucional",
+   "desc": "3 temas ⭐ e 1 🔸",
+   "ordem": 1
+  },
+  "02-direito-administrativo-e-tributario.md": {
+   "titulo": "Direito Administrativo e Tributário",
+   "desc": "3 temas ⭐ e 1 🔸",
+   "ordem": 2
+  },
+  "03-direito-penal.md": {
+   "titulo": "Direito Penal",
+   "desc": "2 temas ⭐ e 1 🔸",
+   "ordem": 3
+  },
+  "04-direito-processual-penal.md": {
+   "titulo": "Direito Processual Penal",
+   "desc": "3 temas ⭐ e 2 🔸",
+   "ordem": 4
+  },
+  "05-direito-civil-e-empresarial.md": {
+   "titulo": "Direito Civil e Empresarial",
+   "desc": "3 temas ⭐ e 1 🔸",
+   "ordem": 5
+  },
+  "06-direito-processual-civil.md": {
+   "titulo": "Direito Processual Civil",
+   "desc": "3 temas ⭐ e 2 🔸",
+   "ordem": 6
+  },
+  "07-direitos-difusos-e-coletivos.md": {
+   "titulo": "Direitos Difusos e Coletivos",
+   "desc": "3 temas ⭐ e 2 🔸",
+   "ordem": 7
+  },
+  "08-direito-da-crianca-e-do-adolescente.md": {
+   "titulo": "Direito da Criança e do Adolescente",
+   "desc": "3 temas ⭐ e 1 🔸",
+   "ordem": 8
+  },
+  "09-direitos-humanos.md": {
+   "titulo": "Direitos Humanos",
+   "desc": "1 temas ⭐",
+   "ordem": 9
+  },
+  "10-principios-e-atribuicoes-institucionais-da-dpe.md": {
+   "titulo": "Princípios e Atribuições Institucionais da DPE",
+   "desc": "2 temas ⭐ e 1 🔸",
+   "ordem": 10
+  },
+  "11-filosofia-do-direito-e-sociologia-juridica.md": {
+   "titulo": "Filosofia do Direito e Sociologia Jurídica",
+   "desc": "⭐ os cinco autores do edital",
+   "ordem": 11
+  },
+  "00-sumario.md": {
+   "titulo": "Sumário dos temas",
+   "desc": "Comece por aqui",
+   "ordem": 0
+  },
+  "12-direito-tributario-obrigacao-e-credito.md": {
+   "titulo": "Tributário: obrigação e crédito",
+   "desc": "⭐ CTN arts. 96 a 193",
+   "ordem": 12
+  },
+  "13-criminologia-e-teorias-da-pena.md": {
+   "titulo": "Criminologia e teorias da pena",
+   "desc": "⭐ resumo e questões",
+   "ordem": 13
+  },
+  "14-direitos-humanos-sistema-interamericano.md": {
+   "titulo": "Direitos Humanos: sistema interamericano",
+   "desc": "⭐ Convenção Americana e Belém do Pará",
+   "ordem": 14
+  },
+  "15-direitos-humanos-sistema-global.md": {
+   "titulo": "Direitos Humanos: sistema global (ONU)",
+   "desc": "⭐ pactos e convenções da ONU",
+   "ordem": 15
+  },
+  "16-lei-complementar-80-1994.md": {
+   "titulo": "Lei Complementar 80/1994",
+   "desc": "⭐ disposições gerais e Estados",
+   "ordem": 16
+  },
+  "17-lei-complementar-988-2006-sp.md": {
+   "titulo": "Lei Complementar paulista 988/2006",
+   "desc": "⭐ lei orgânica da DPE-SP",
+   "ordem": 17
+  }
+ }
+}

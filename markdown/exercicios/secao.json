@@ -1,0 +1,61 @@
+{
+ "titulo": "✏️ Exercícios",
+ "tipo": "simulado",
+ "arquivos": {
+  "01-exercicios-i.md": {
+   "titulo": "Exercícios I: Direito Constitucional",
+   "desc": "7 questões · História I",
+   "ordem": 1
+  },
+  "02-exercicios-ii.md": {
+   "titulo": "Exercícios II: Direito Administrativo e Tributário",
+   "desc": "9 questões · História II",
+   "ordem": 2
+  },
+  "03-exercicios-iii.md": {
+   "titulo": "Exercícios III: Direito Penal",
+   "desc": "7 questões · História III",
+   "ordem": 3
+  },
+  "04-exercicios-iv.md": {
+   "titulo": "Exercícios IV: Direito Processual Penal",
+   "desc": "8 questões · História IV",
+   "ordem": 4
+  },
+  "05-exercicios-v.md": {
+   "titulo": "Exercícios V: Direito Civil e Empresarial",
+   "desc": "7 questões · História V",
+   "ordem": 5
+  },
+  "06-exercicios-vi.md": {
+   "titulo": "Exercícios VI: Direito Processual Civil",
+   "desc": "8 questões · História VI",
+   "ordem": 6
+  },
+  "07-exercicios-vii.md": {
+   "titulo": "Exercícios VII: Direitos Difusos e Coletivos",
+   "desc": "8 questões · História VII",
+   "ordem": 7
+  },
+  "08-exercicios-viii.md": {
+   "titulo": "Exercícios VIII: Direito da Criança e do Adolescente",
+   "desc": "7 questões · História VIII",
+   "ordem": 8
+  },
+  "09-exercicios-ix.md": {
+   "titulo": "Exercícios IX: Direitos Humanos",
+   "desc": "6 questões · História IX",
+   "ordem": 9
+  },
+  "10-exercicios-x.md": {
+   "titulo": "Exercícios X: Princípios e Atribuições Institucionais",
+   "desc": "7 questões · História X",
+   "ordem": 10
+  },
+  "11-exercicios-xi.md": {
+   "titulo": "Exercícios XI: Filosofia do Direito e Sociologia Jurídica",
+   "desc": "8 questões · História XI",
+   "ordem": 11
+  }
+ }
+}

@@ -1,0 +1,567 @@
+{
+ "arquivos": [
+  {
+   "arquivo": "edital/X Concurso Público de Provas e Títulos para Ingresso na Carreira de Defensora ou Defensor Público do Estado de São Paulo.md",
+   "pasta": "edital",
+   "titulo": "X Concurso Público de Provas e Títulos para Ingresso na Carreira de Defensora ou Defensor Público do Estado de São Paulo",
+   "questoes": 0
+  },
+  {
+   "arquivo": "exercicios/01-exercicios-i.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios I: O primeiro plantão de Dandara",
+   "questoes": 7
+  },
+  {
+   "arquivo": "exercicios/02-exercicios-ii.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios II: A barraca de Dona Cida",
+   "questoes": 9
+  },
+  {
+   "arquivo": "exercicios/03-exercicios-iii.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios III: A noite de Tiago",
+   "questoes": 7
+  },
+  {
+   "arquivo": "exercicios/04-exercicios-iv.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios IV: O processo contra Tiago",
+   "questoes": 8
+  },
+  {
+   "arquivo": "exercicios/05-exercicios-v.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios V: A casa de Dona Lourdes",
+   "questoes": 7
+  },
+  {
+   "arquivo": "exercicios/06-exercicios-vi.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios VI: As cinco senhas da tarde",
+   "questoes": 8
+  },
+  {
+   "arquivo": "exercicios/07-exercicios-vii.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios VII: O rio que mudou de cor",
+   "questoes": 8
+  },
+  {
+   "arquivo": "exercicios/08-exercicios-viii.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios VIII: A semana de Kauã",
+   "questoes": 7
+  },
+  {
+   "arquivo": "exercicios/09-exercicios-ix.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios IX: A travessia de Yolanda",
+   "questoes": 6
+  },
+  {
+   "arquivo": "exercicios/10-exercicios-x.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios X: O primeiro mês na Defensoria",
+   "questoes": 7
+  },
+  {
+   "arquivo": "exercicios/11-exercicios-xi.md",
+   "pasta": "exercicios",
+   "titulo": "Exercícios XI: O clube de leitura",
+   "questoes": 8
+  },
+  {
+   "arquivo": "historias/01-historia-i.md",
+   "pasta": "historias",
+   "titulo": "História I: O primeiro plantão de Dandara",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/02-historia-ii.md",
+   "pasta": "historias",
+   "titulo": "História II: A barraca de Dona Cida",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/03-historia-iii.md",
+   "pasta": "historias",
+   "titulo": "História III: A noite de Tiago",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/04-historia-iv.md",
+   "pasta": "historias",
+   "titulo": "História IV: O processo contra Tiago",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/05-historia-v.md",
+   "pasta": "historias",
+   "titulo": "História V: A casa de Dona Lourdes",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/06-historia-vi.md",
+   "pasta": "historias",
+   "titulo": "História VI: As cinco senhas da tarde",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/07-historia-vii.md",
+   "pasta": "historias",
+   "titulo": "História VII: O rio que mudou de cor",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/08-historia-viii.md",
+   "pasta": "historias",
+   "titulo": "História VIII: A semana de Kauã",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/09-historia-ix.md",
+   "pasta": "historias",
+   "titulo": "História IX: A travessia de Yolanda",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/10-historia-x.md",
+   "pasta": "historias",
+   "titulo": "História X: O primeiro mês na Defensoria",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/11-historia-xi.md",
+   "pasta": "historias",
+   "titulo": "História XI: O clube de leitura",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/00-sumario.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Sumário: Pareto e temas de alta probabilidade",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/01-direito-constitucional.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Constitucional",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/02-direito-administrativo-e-tributario.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Administrativo e Tributário",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/03-direito-penal.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/04-direito-processual-penal.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Processual Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/05-direito-civil-e-empresarial.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Civil e Empresarial",
+   "questoes": 2
+  },
+  {
+   "arquivo": "legislação-destacado/06-direito-processual-civil.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito Processual Civil",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/07-direitos-difusos-e-coletivos.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direitos Difusos e Coletivos",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/08-direito-da-crianca-e-do-adolescente.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direito da Criança e do Adolescente",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/09-direitos-humanos.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direitos Humanos",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/10-principios-e-atribuicoes-institucionais-da-dpe.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Princípios e Atribuições Institucionais da DPE",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/11-filosofia-do-direito-e-sociologia-juridica.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Filosofia do Direito e Sociologia Jurídica",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/12-direito-tributario-obrigacao-e-credito.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Tributário: obrigação e crédito",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/13-criminologia-e-teorias-da-pena.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Criminologia e teorias da pena",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/14-direitos-humanos-sistema-interamericano.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direitos Humanos: sistema interamericano",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/15-direitos-humanos-sistema-global.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Direitos Humanos: sistema global (ONU)",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/16-lei-complementar-80-1994.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Lei Complementar 80/1994",
+   "questoes": 0
+  },
+  {
+   "arquivo": "legislação-destacado/17-lei-complementar-988-2006-sp.md",
+   "pasta": "legislação-destacado",
+   "titulo": "Lei Complementar paulista 988/2006",
+   "questoes": 0
+  },
+  {
+   "arquivo": "provas/DPE-SP-2006.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2006 — Defensor Público (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/DPE-SP-2009.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2009 — Defensor Público (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/DPE-SP-2010.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2010 — Defensor Público (prova oficial)",
+   "questoes": 88
+  },
+  {
+   "arquivo": "provas/DPE-SP-2012.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2012 — Defensor Público (prova oficial)",
+   "questoes": 88
+  },
+  {
+   "arquivo": "provas/DPE-SP-2013.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2013 — Defensor Público (prova oficial)",
+   "questoes": 88
+  },
+  {
+   "arquivo": "provas/DPE-SP-2015.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2015 — Defensor Público (prova oficial)",
+   "questoes": 88
+  },
+  {
+   "arquivo": "provas/DPE-SP-2019.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2019 — Defensor Público (prova oficial)",
+   "questoes": 88
+  },
+  {
+   "arquivo": "provas/DPE-SP-2023.md",
+   "pasta": "provas",
+   "titulo": "DPE-SP 2023 — Defensor Público (prova oficial)",
+   "questoes": 88
+  }
+ ],
+ "secoes": {
+  "edital": {
+   "titulo": "📜 Edital",
+   "tipo": "doc",
+   "arquivos": {
+    "X Concurso Público de Provas e Títulos para Ingresso na Carreira de Defensora ou Defensor Público do Estado de São Paulo.md": {
+     "titulo": "Edital DPE-SP 2026",
+     "desc": "Regras, conteúdo programático (Anexo II) e cronograma (Anexo III)"
+    }
+   }
+  },
+  "exercicios": {
+   "titulo": "✏️ Exercícios",
+   "tipo": "simulado",
+   "arquivos": {
+    "01-exercicios-i.md": {
+     "titulo": "Exercícios I: Direito Constitucional",
+     "desc": "7 questões · História I",
+     "ordem": 1
+    },
+    "02-exercicios-ii.md": {
+     "titulo": "Exercícios II: Direito Administrativo e Tributário",
+     "desc": "9 questões · História II",
+     "ordem": 2
+    },
+    "03-exercicios-iii.md": {
+     "titulo": "Exercícios III: Direito Penal",
+     "desc": "7 questões · História III",
+     "ordem": 3
+    },
+    "04-exercicios-iv.md": {
+     "titulo": "Exercícios IV: Direito Processual Penal",
+     "desc": "8 questões · História IV",
+     "ordem": 4
+    },
+    "05-exercicios-v.md": {
+     "titulo": "Exercícios V: Direito Civil e Empresarial",
+     "desc": "7 questões · História V",
+     "ordem": 5
+    },
+    "06-exercicios-vi.md": {
+     "titulo": "Exercícios VI: Direito Processual Civil",
+     "desc": "8 questões · História VI",
+     "ordem": 6
+    },
+    "07-exercicios-vii.md": {
+     "titulo": "Exercícios VII: Direitos Difusos e Coletivos",
+     "desc": "8 questões · História VII",
+     "ordem": 7
+    },
+    "08-exercicios-viii.md": {
+     "titulo": "Exercícios VIII: Direito da Criança e do Adolescente",
+     "desc": "7 questões · História VIII",
+     "ordem": 8
+    },
+    "09-exercicios-ix.md": {
+     "titulo": "Exercícios IX: Direitos Humanos",
+     "desc": "6 questões · História IX",
+     "ordem": 9
+    },
+    "10-exercicios-x.md": {
+     "titulo": "Exercícios X: Princípios e Atribuições Institucionais",
+     "desc": "7 questões · História X",
+     "ordem": 10
+    },
+    "11-exercicios-xi.md": {
+     "titulo": "Exercícios XI: Filosofia do Direito e Sociologia Jurídica",
+     "desc": "8 questões · História XI",
+     "ordem": 11
+    }
+   }
+  },
+  "historias": {
+   "titulo": "📖 Histórias",
+   "tipo": "doc",
+   "arquivos": {
+    "01-historia-i.md": {
+     "titulo": "História I: O primeiro plantão de Dandara",
+     "desc": "Direito Constitucional · 4 temas",
+     "ordem": 1
+    },
+    "02-historia-ii.md": {
+     "titulo": "História II: A barraca de Dona Cida",
+     "desc": "Direito Administrativo e Tributário · 5 temas",
+     "ordem": 2
+    },
+    "03-historia-iii.md": {
+     "titulo": "História III: A noite de Tiago",
+     "desc": "Direito Penal · 4 temas",
+     "ordem": 3
+    },
+    "04-historia-iv.md": {
+     "titulo": "História IV: O processo contra Tiago",
+     "desc": "Direito Processual Penal · 5 temas",
+     "ordem": 4
+    },
+    "05-historia-v.md": {
+     "titulo": "História V: A casa de Dona Lourdes",
+     "desc": "Direito Civil e Empresarial · 4 temas",
+     "ordem": 5
+    },
+    "06-historia-vi.md": {
+     "titulo": "História VI: As cinco senhas da tarde",
+     "desc": "Direito Processual Civil · 5 temas",
+     "ordem": 6
+    },
+    "07-historia-vii.md": {
+     "titulo": "História VII: O rio que mudou de cor",
+     "desc": "Direitos Difusos e Coletivos · 5 temas",
+     "ordem": 7
+    },
+    "08-historia-viii.md": {
+     "titulo": "História VIII: A semana de Kauã",
+     "desc": "Direito da Criança e do Adolescente · 4 temas",
+     "ordem": 8
+    },
+    "09-historia-ix.md": {
+     "titulo": "História IX: A travessia de Yolanda",
+     "desc": "Direitos Humanos · 3 temas",
+     "ordem": 9
+    },
+    "10-historia-x.md": {
+     "titulo": "História X: O primeiro mês na Defensoria",
+     "desc": "Princípios e Atribuições Institucionais · 4 temas",
+     "ordem": 10
+    },
+    "11-historia-xi.md": {
+     "titulo": "História XI: O clube de leitura",
+     "desc": "Filosofia do Direito e Sociologia Jurídica · 4 temas",
+     "ordem": 11
+    }
+   }
+  },
+  "legislação-destacado": {
+   "titulo": "🎯 Legislação (Pareto e alta probabilidade)",
+   "tipo": "doc",
+   "arquivos": {
+    "01-direito-constitucional.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "3 temas ⭐ e 1 🔸",
+     "ordem": 1
+    },
+    "02-direito-administrativo-e-tributario.md": {
+     "titulo": "Direito Administrativo e Tributário",
+     "desc": "3 temas ⭐ e 1 🔸",
+     "ordem": 2
+    },
+    "03-direito-penal.md": {
+     "titulo": "Direito Penal",
+     "desc": "2 temas ⭐ e 1 🔸",
+     "ordem": 3
+    },
+    "04-direito-processual-penal.md": {
+     "titulo": "Direito Processual Penal",
+     "desc": "3 temas ⭐ e 2 🔸",
+     "ordem": 4
+    },
+    "05-direito-civil-e-empresarial.md": {
+     "titulo": "Direito Civil e Empresarial",
+     "desc": "3 temas ⭐ e 1 🔸",
+     "ordem": 5
+    },
+    "06-direito-processual-civil.md": {
+     "titulo": "Direito Processual Civil",
+     "desc": "3 temas ⭐ e 2 🔸",
+     "ordem": 6
+    },
+    "07-direitos-difusos-e-coletivos.md": {
+     "titulo": "Direitos Difusos e Coletivos",
+     "desc": "3 temas ⭐ e 2 🔸",
+     "ordem": 7
+    },
+    "08-direito-da-crianca-e-do-adolescente.md": {
+     "titulo": "Direito da Criança e do Adolescente",
+     "desc": "3 temas ⭐ e 1 🔸",
+     "ordem": 8
+    },
+    "09-direitos-humanos.md": {
+     "titulo": "Direitos Humanos",
+     "desc": "1 temas ⭐",
+     "ordem": 9
+    },
+    "10-principios-e-atribuicoes-institucionais-da-dpe.md": {
+     "titulo": "Princípios e Atribuições Institucionais da DPE",
+     "desc": "2 temas ⭐ e 1 🔸",
+     "ordem": 10
+    },
+    "11-filosofia-do-direito-e-sociologia-juridica.md": {
+     "titulo": "Filosofia do Direito e Sociologia Jurídica",
+     "desc": "⭐ os cinco autores do edital",
+     "ordem": 11
+    },
+    "00-sumario.md": {
+     "titulo": "Sumário dos temas",
+     "desc": "Comece por aqui",
+     "ordem": 0
+    },
+    "12-direito-tributario-obrigacao-e-credito.md": {
+     "titulo": "Tributário: obrigação e crédito",
+     "desc": "⭐ CTN arts. 96 a 193",
+     "ordem": 12
+    },
+    "13-criminologia-e-teorias-da-pena.md": {
+     "titulo": "Criminologia e teorias da pena",
+     "desc": "⭐ resumo e questões",
+     "ordem": 13
+    },
+    "14-direitos-humanos-sistema-interamericano.md": {
+     "titulo": "Direitos Humanos: sistema interamericano",
+     "desc": "⭐ Convenção Americana e Belém do Pará",
+     "ordem": 14
+    },
+    "15-direitos-humanos-sistema-global.md": {
+     "titulo": "Direitos Humanos: sistema global (ONU)",
+     "desc": "⭐ pactos e convenções da ONU",
+     "ordem": 15
+    },
+    "16-lei-complementar-80-1994.md": {
+     "titulo": "Lei Complementar 80/1994",
+     "desc": "⭐ disposições gerais e Estados",
+     "ordem": 16
+    },
+    "17-lei-complementar-988-2006-sp.md": {
+     "titulo": "Lei Complementar paulista 988/2006",
+     "desc": "⭐ lei orgânica da DPE-SP",
+     "ordem": 17
+    }
+   }
+  },
+  "provas": {
+   "titulo": "📝 Provas anteriores (FCC, oficiais)",
+   "tipo": "simulado",
+   "ordem": "desc",
+   "arquivos": {
+    "DPE-SP-2006.md": {
+     "titulo": "DPE-SP 2006",
+     "desc": "Prova oficial · 100 questões"
+    },
+    "DPE-SP-2009.md": {
+     "titulo": "DPE-SP 2009",
+     "desc": "Prova oficial · 100 questões"
+    },
+    "DPE-SP-2010.md": {
+     "titulo": "DPE-SP 2010",
+     "desc": "Prova oficial · 88 questões"
+    },
+    "DPE-SP-2012.md": {
+     "titulo": "DPE-SP 2012",
+     "desc": "Prova oficial · 88 questões"
+    },
+    "DPE-SP-2013.md": {
+     "titulo": "DPE-SP 2013",
+     "desc": "Prova oficial · 88 questões"
+    },
+    "DPE-SP-2015.md": {
+     "titulo": "DPE-SP 2015",
+     "desc": "Prova oficial · 88 questões"
+    },
+    "DPE-SP-2019.md": {
+     "titulo": "DPE-SP 2019",
+     "desc": "Prova oficial · 88 questões"
+    },
+    "DPE-SP-2023.md": {
+     "titulo": "DPE-SP 2023",
+     "desc": "Prova oficial · 88 questões"
+    }
+   }
+  }
+ }
+}

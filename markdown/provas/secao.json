@@ -1,0 +1,39 @@
+{
+ "titulo": "📝 Provas anteriores (FCC, oficiais)",
+ "tipo": "simulado",
+ "ordem": "desc",
+ "arquivos": {
+  "DPE-SP-2006.md": {
+   "titulo": "DPE-SP 2006",
+   "desc": "Prova oficial · 100 questões"
+  },
+  "DPE-SP-2009.md": {
+   "titulo": "DPE-SP 2009",
+   "desc": "Prova oficial · 100 questões"
+  },
+  "DPE-SP-2010.md": {
+   "titulo": "DPE-SP 2010",
+   "desc": "Prova oficial · 88 questões"
+  },
+  "DPE-SP-2012.md": {
+   "titulo": "DPE-SP 2012",
+   "desc": "Prova oficial · 88 questões"
+  },
+  "DPE-SP-2013.md": {
+   "titulo": "DPE-SP 2013",
+   "desc": "Prova oficial · 88 questões"
+  },
+  "DPE-SP-2015.md": {
+   "titulo": "DPE-SP 2015",
+   "desc": "Prova oficial · 88 questões"
+  },
+  "DPE-SP-2019.md": {
+   "titulo": "DPE-SP 2019",
+   "desc": "Prova oficial · 88 questões"
+  },
+  "DPE-SP-2023.md": {
+   "titulo": "DPE-SP 2023",
+   "desc": "Prova oficial · 88 questões"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "titulo": "📖 Histórias",
+ "tipo": "doc",
+ "arquivos": {
+  "01-historia-i.md": {
+   "titulo": "História I: O primeiro plantão de Dandara",
+   "desc": "Direito Constitucional · 4 temas",
+   "ordem": 1
+  },
+  "02-historia-ii.md": {
+   "titulo": "História II: A barraca de Dona Cida",
+   "desc": "Direito Administrativo e Tributário · 5 temas",
+   "ordem": 2
+  },
+  "03-historia-iii.md": {
+   "titulo": "História III: A noite de Tiago",
+   "desc": "Direito Penal · 4 temas",
+   "ordem": 3
+  },
+  "04-historia-iv.md": {
+   "titulo": "História IV: O processo contra Tiago",
+   "desc": "Direito Processual Penal · 5 temas",
+   "ordem": 4
+  },
+  "05-historia-v.md": {
+   "titulo": "História V: A casa de Dona Lourdes",
+   "desc": "Direito Civil e Empresarial · 4 temas",
+   "ordem": 5
+  },
+  "06-historia-vi.md": {
+   "titulo": "História VI: As cinco senhas da tarde",
+   "desc": "Direito Processual Civil · 5 temas",
+   "ordem": 6
+  },
+  "07-historia-vii.md": {
+   "titulo": "História VII: O rio que mudou de cor",
+   "desc": "Direitos Difusos e Coletivos · 5 temas",
+   "ordem": 7
+  },
+  "08-historia-viii.md": {
+   "titulo": "História VIII: A semana de Kauã",
+   "desc": "Direito da Criança e do Adolescente · 4 temas",
+   "ordem": 8
+  },
+  "09-historia-ix.md": {
+   "titulo": "História IX: A travessia de Yolanda",
+   "desc": "Direitos Humanos · 3 temas",
+   "ordem": 9
+  },
+  "10-historia-x.md": {
+   "titulo": "História X: O primeiro mês na Defensoria",
+   "desc": "Princípios e Atribuições Institucionais · 4 temas",
+   "ordem": 10
+  },
+  "11-historia-xi.md": {
+   "titulo": "História XI: O clube de leitura",
+   "desc": "Filosofia do Direito e Sociologia Jurídica · 4 temas",
+   "ordem": 11
+  }
+ }
+}
