@@ -829,7 +829,7 @@ function botaoCopiar(slot, texto) {
 }
 
 // Botão discreto no canto inferior direito; aparece depois de rolar e fica acima da barra de Conferir/Zerar
-// Botão "← Voltar" flutuante: depois de seguir um link de âncora (#id na mesma página ou ?doc=...#id em outra), leva de volta
+// Botão "← Voltar" flutuante: depois de seguir um link de âncora ou um link do texto para outra página, leva de volta
 // ao ponto exato do clique e some. Guarda a origem em sessionStorage; some também se o usuário voltar pelo navegador.
 (function voltaAncora() {
   const CH = 'dpesp:volta', ROLA = 'dpesp:volta-rola';
@@ -848,8 +848,10 @@ function botaoCopiar(slot, texto) {
     const a = e.target.closest && e.target.closest('#app a[href]');
     if (!a || a.matches('[data-abre], .ancora') || a.target === '_blank') return;
     let u; try { u = new URL(a.href, location.href); } catch { return; }
-    if (u.origin !== location.origin || u.pathname !== location.pathname || !u.hash) return;
-    guarda({ url: aqui(), hash: location.hash, y: scrollY });
+    if (u.origin !== location.origin || u.pathname !== location.pathname) return;
+    // sem #: vale só para referência dentro do texto (ex.: "Como já caiu" -> prova); menu, cartões e Próximo/Anterior ficam de fora
+    if (!u.hash && (!u.search || u.search === location.search || a.matches('.back') || !a.closest('.doc, .q'))) return;
+    guarda({ url: aqui(), hash: location.hash, y: scrollY, para: u.search ? u.pathname + u.search : aqui() });
     if (!u.search || u.search === location.search) setTimeout(mostra, 0); // mesma página: o navegador só rola até a âncora
   }, true);
 
@@ -865,7 +867,7 @@ function botaoCopiar(slot, texto) {
 
   // Ao carregar: se chegou por um link de âncora de outro documento, mostra o botão; se voltou ao ponto de origem, recoloca a rolagem
   const v = ler();
-  if (v && location.hash && (v.url !== aqui() || location.hash !== v.hash)) mostra(); else if (v) esconde();
+  if (v && v.para === aqui() && (v.url !== aqui() || location.hash !== v.hash)) mostra(); else if (v) esconde();
   const y = Number(sessionStorage.getItem(ROLA));
   if (y) {
     try { sessionStorage.removeItem(ROLA); } catch {}
